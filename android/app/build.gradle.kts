@@ -124,7 +124,7 @@ tasks.configureEach {
 dependencies {
 	compileOnly(project(":avf-stubs"))
 
-	implementation(platform("androidx.compose:compose-bom:2026.09.00"))
+	implementation(platform("androidx.compose:compose-bom:2026.12.00"))
 	implementation("androidx.activity:activity-compose:1.13.0")
 	implementation("androidx.compose.foundation:foundation")
 	implementation("androidx.compose.material3:material3")
@@ -134,18 +134,18 @@ dependencies {
 	implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.0")
 	implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.11.0")
 	implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
-	implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
+	implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 	implementation("dev.rikka.shizuku:api:13.1.5")
 	implementation("dev.rikka.shizuku:provider:13.1.5")
 	implementation("org.lsposed.hiddenapibypass:hiddenapibypass:6.2")
-	implementation("com.github.mwiede:jsch:2.28.8")
+	implementation("com.github.mwiede:jsch:2.28.9")
 	// Airi's client: whether Airi is installed, and its Linux apps on the launcher.
 	implementation("airi:client:0.4.0@aar")
 
 	testImplementation("junit:junit:4.13.2")
 	testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
 
-	androidTestImplementation(platform("androidx.compose:compose-bom:2026.09.00"))
+	androidTestImplementation(platform("androidx.compose:compose-bom:2026.12.00"))
 	androidTestImplementation("androidx.compose.ui:ui-test-junit4")
 	androidTestImplementation("androidx.test:runner:1.7.0")
 	androidTestImplementation("androidx.test.ext:junit:1.3.0")
